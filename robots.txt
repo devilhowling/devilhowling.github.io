@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://devilhowling.github.io/sitemap.xml
